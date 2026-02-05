@@ -1,0 +1,473 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.foryoupage {
+    display: flex;
+}
+
+.menu {
+    height: 95vh;
+    width: 18%;
+    position: fixed;
+    padding-top: 25px;
+    padding-left: 15px;
+    border-right: 1px solid #ccc;
+}
+
+.menu img {
+    width: 50%;
+}
+
+.menu .items {
+    padding-top: 35px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    padding-bottom: 30px;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    padding-left: 10px;
+    width: 80%;
+    height: 35px;
+}
+.menu a:hover{
+    border: 1px solid #efeeee;
+    background-color: #efeeee;
+    border-radius: 10px;
+}
+.menu svg {
+    width: 25px;
+    padding-right: 15px;
+}
+
+.circle {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ccc;
+    margin-right: 10px;
+}
+
+.content {
+    width: 55%;
+    margin-left: auto;
+    padding-right: 30px;
+}
+
+.story {
+    display: flex;
+    align-items: center;
+    width: 650px;
+    margin: 25px 50px;
+    overflow: hidden;
+    position: relative;
+    justify-content: space-between;
+}
+
+.story-track-wrapper {
+    overflow: hidden;
+    width: 100%;
+}
+
+.story-track {
+    display: flex;
+    transition: transform 0.4s ease;
+}
+
+.story-item {
+    width: 100px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.story-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: #ccc;
+}
+
+.story-circle img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    border: 2px solid white;
+    object-fit: cover;
+}
+
+.story-name {
+    font-size: 12px;
+    margin-top: 5px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.nav {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    width: 30px;
+    height: 100%;
+}
+
+.info {
+    width: 25%;
+    position: right;
+}
+
+.profile {
+    display: flex;
+    margin: 30px 30px 30px 0px;
+    align-items: center;
+}
+
+.prof_circle {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ccc;
+}
+
+.username {
+    margin-left: 10px;
+    margin-right: 105px;
+}
+
+.info a {
+    text-decoration: none;
+    color: blue;
+
+}
+
+.suggested {
+    display: flex;
+    justify-content: space-between;
+    padding-right: 30px;
+    padding-left: 10px;
+}
+
+.info img {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.links {
+    padding: 10px;
+}
+
+.links a {
+    text-decoration: none;
+    color: #ccc;
+    font-size: 13px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.message-box {
+    width: 230px;
+    height: 45px;
+    border: 1px solid #ccc;
+    border-radius: 25px;
+    box-shadow: inset;
+    position: fixed;
+    bottom: 30px;
+    margin-left: 45px;
+    background-color: white;
+    padding: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.msg a {
+    text-decoration: none;
+    color: black;
+    display: flex;
+    align-items: center;
+    font-size: 17px;
+    margin-right: 25px;
+}
+
+.msg svg {
+    width: 25px;
+    padding-right: 5px;
+}
+
+.avatar-stack {
+    display: flex;
+    align-items: center;
+}
+
+.message-box .circle {
+    width: 30px;
+    height: 30px;
+    background-color: #ccc;
+    border-radius: 50%;
+    border: 2px solid white;
+    margin-left: -23px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 16px;
+    color: #444;
+    z-index: 1;
+}
+
+.posts {
+    display: flex;
+    flex-direction: column;
+    width: 450px;
+    margin-left: 150px;
+    margin-bottom: 10px;
+}
+
+.postheader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    margin-left: 15px;
+    gap: 10px;
+    width: 88%;
+}
+
+.postuser {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    /* Takes up available space */
+    overflow: hidden;
+}
+
+.postuser img {
+    height: 30px;
+    width: 30px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.postinfo {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+#editpost {
+    font-weight: 900;
+    background: none;
+    border: none;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.postimage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.interaction {
+    display: flex;
+    margin: 15px 25px;
+    justify-content: space-between;
+}
+
+.interaction .likes button {
+    background: none;
+    border: none;
+    padding-right: 15px;
+}
+
+.likes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.save button {
+    background: none;
+    border: none;
+}
+
+.interaction svg {
+    width: 20px;
+}
+
+.userpostinfo {
+    display: flex;
+    justify-content: start;
+    margin: 5px 25px;
+}
+
+#name {
+    padding-right: 15px;
+}
+
+.comments {
+    margin: 10px 20px;
+}
+
+.comments button {
+    background: none;
+    border: none;
+    padding: 5px;
+    color: #9e9d9d;
+}
+
+@media screen and (max-width: 1024px) {
+    .menu {
+        width: 60px;
+        min-width: 60px;
+        padding: 15px 5px;
+    }
+
+    .menu img {
+        display: none;
+    }
+
+    .menu a {
+        font-size: 0;
+        justify-content: center;
+    }
+
+    .menu svg {
+        margin: 0;
+    }
+
+    .content {
+        margin-left: 60px;
+        width: calc(100% - 60px);
+    }
+
+    .info {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .menu {
+        flex-direction: row;
+        width: 100%;
+        height: 60px;
+        position: fixed;
+        bottom: 0;
+        top: auto;
+        padding: 0;
+        justify-content: space-around;
+        border-top: 1px solid #ccc;
+        border-right: none;
+        z-index: 999;
+    }
+
+    .menu .items {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-around;
+        width: 100%;
+        gap: 10px;
+    }
+
+    .menu .items a {
+        display: none;
+    }
+
+    .menu .items a:nth-child(1),
+    .menu .items a:nth-child(2),
+    .menu .items a:nth-child(4),
+    .menu .items a:nth-child(7),
+    .menu .items a:nth-child(8) {
+        display: flex;
+    }
+
+    .content {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px;
+        padding-bottom: 80px;
+    }
+
+    .interaction {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .notification-bar {
+        position: fixed;
+        top: 0;
+        right: 0;
+        display: flex;
+        gap: 15px;
+        padding: 10px;
+        background: white;
+        z-index: 1000;
+    }
+
+    .notification-bar svg {
+        width: 24px;
+        height: 24px;
+        cursor: pointer;
+    }
+}
+
+.search-modal {
+    position: fixed;
+    top: 0;
+    left: 55px;
+    width: 400px;
+    height: 100%;
+    background: white;
+    box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+    z-index: 1000;
+    transition: transform 0.3s ease;
+    border: 1px solid #ccc;
+}
+.search-modal h2{
+    padding:20px;
+}
+.search-container input {
+    width: 90%;
+    padding:10px;
+    margin-left: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #ccc;
+}
+.recent{
+    margin-left: 15px;
+    margin-top: 40px;
+}
+.recent p{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    margin-top: 50%;
+}
+.hidden {
+    display: none;
+}
